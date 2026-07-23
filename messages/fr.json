@@ -1,0 +1,54 @@
+{
+  "Navigation": {
+    "home": "Accueil",
+    "world": "Monde",
+    "business": "Affaires",
+    "technology": "Technologie",
+    "sports": "Sports",
+    "entertainment": "Divertissement",
+    "search": "Recherche"
+  },
+  "HomePage": {
+    "featured": "À la Une",
+    "latest": "Dernières Nouvelles",
+    "readMore": "Lire la suite"
+  },
+  "NotFound": {
+    "title": "Page non trouvée"
+  },
+  "Article": {
+    "by": "Par",
+    "publishedOn": "Publié le",
+    "minRead": "min de lecture",
+    "relatedArticles": "Articles Liés",
+    "back": "Retour",
+    "share": "Partager",
+    "aboutAuthor": "À propos de l'auteur"
+  },
+  "Search": {
+    "placeholder": "Rechercher des articles...",
+    "noResults": "Aucun résultat pour",
+    "resultsFor": "Résultats pour"
+  },
+  "Footer": {
+    "rights": "Tous droits réservés.",
+    "about": "À propos",
+    "contact": "Contact",
+    "terms": "Conditions d'utilisation",
+    "tagline": "La Perspective Mondiale."
+  },
+  "Newsletter": {
+    "title": "Abonnez-vous à notre newsletter",
+    "description": "Recevez les dernières nouvelles et mises à jour directement dans votre boîte de réception.",
+    "placeholder": "Entrez votre adresse e-mail",
+    "button": "S'abonner"
+  },
+  "Comments": {
+    "title": "Commentaires",
+    "placeholderName": "Votre Nom",
+    "placeholderComment": "Ajouter un commentaire...",
+    "post": "Publier le commentaire",
+    "delete": "Supprimer",
+    "noComments": "Aucun commentaire pour le moment. Soyez le premier à partager votre avis !"
+  }
+}

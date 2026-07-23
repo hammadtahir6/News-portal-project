@@ -1,0 +1,54 @@
+{
+  "Navigation": {
+    "home": "Home",
+    "world": "World",
+    "business": "Business",
+    "technology": "Technology",
+    "sports": "Sports",
+    "entertainment": "Entertainment",
+    "search": "Search"
+  },
+  "HomePage": {
+    "featured": "Featured Story",
+    "latest": "Latest News",
+    "readMore": "Read More"
+  },
+  "NotFound": {
+    "title": "Page Not Found"
+  },
+  "Article": {
+    "by": "By",
+    "publishedOn": "Published on",
+    "minRead": "min read",
+    "relatedArticles": "Related Articles",
+    "back": "Back",
+    "share": "Share",
+    "aboutAuthor": "About the Author"
+  },
+  "Search": {
+    "placeholder": "Search articles...",
+    "noResults": "No results found for",
+    "resultsFor": "Results for"
+  },
+  "Footer": {
+    "rights": "All rights reserved.",
+    "about": "About",
+    "contact": "Contact",
+    "terms": "Terms of Service",
+    "tagline": "The Global Perspective."
+  },
+  "Newsletter": {
+    "title": "Subscribe to our Newsletter",
+    "description": "Get the latest news and updates delivered straight to your inbox.",
+    "placeholder": "Enter your email address",
+    "button": "Subscribe"
+  },
+  "Comments": {
+    "title": "Comments",
+    "placeholderName": "Your Name",
+    "placeholderComment": "Add a comment...",
+    "post": "Post Comment",
+    "delete": "Delete",
+    "noComments": "No comments yet. Be the first to share your thoughts!"
+  }
+}

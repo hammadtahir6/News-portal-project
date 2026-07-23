@@ -1,0 +1,54 @@
+{
+  "Navigation": {
+    "home": "ہوم",
+    "world": "دنیا",
+    "business": "کاروبار",
+    "technology": "ٹیکنالوجی",
+    "sports": "کھیل",
+    "entertainment": "تفریح",
+    "search": "تلاش کریں"
+  },
+  "HomePage": {
+    "featured": "نمایاں کہانی",
+    "latest": "تازہ ترین خبریں",
+    "readMore": "مزید پڑھیں"
+  },
+  "NotFound": {
+    "title": "صفحہ نہیں ملا"
+  },
+  "Article": {
+    "by": "از",
+    "publishedOn": "شائع شدہ",
+    "minRead": "منٹ پڑھنے کا وقت",
+    "relatedArticles": "متعلقہ مضامین",
+    "back": "واپس",
+    "share": "شیئر کریں",
+    "aboutAuthor": "مصنف کے بارے میں"
+  },
+  "Search": {
+    "placeholder": "مضامین تلاش کریں...",
+    "noResults": "کوئی نتائج نہیں ملے",
+    "resultsFor": "کے نتائج"
+  },
+  "Footer": {
+    "rights": "جملہ حقوق محفوظ ہیں۔",
+    "about": "ہمارے بارے میں",
+    "contact": "رابطہ کریں",
+    "terms": "شرائط و ضوابط",
+    "tagline": "عالمی تناظر۔"
+  },
+  "Newsletter": {
+    "title": "ہمارے نیوز لیٹر کو سبسکرائب کریں",
+    "description": "تازہ ترین خبریں اور اپ ڈیٹس براہ راست اپنے ان باکس میں حاصل کریں۔",
+    "placeholder": "اپنا ای میل ایڈریس درج کریں",
+    "button": "سبسکرائب کریں"
+  },
+  "Comments": {
+    "title": "تبصرے",
+    "placeholderName": "آپ کا نام",
+    "placeholderComment": "تبصرہ شامل کریں...",
+    "post": "تبصرہ شائع کریں",
+    "delete": "حذف کریں",
+    "noComments": "ابھی تک کوئی تبصرہ نہیں۔ اپنی رائے دینے والے پہلے شخص بنیں!"
+  }
+}

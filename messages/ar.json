@@ -1,0 +1,54 @@
+{
+  "Navigation": {
+    "home": "الرئيسية",
+    "world": "العالم",
+    "business": "الأعمال",
+    "technology": "التكنولوجيا",
+    "sports": "الرياضة",
+    "entertainment": "الترفيه",
+    "search": "بحث"
+  },
+  "HomePage": {
+    "featured": "قصة مميزة",
+    "latest": "أحدث الأخبار",
+    "readMore": "اقرأ المزيد"
+  },
+  "NotFound": {
+    "title": "الصفحة غير موجودة"
+  },
+  "Article": {
+    "by": "بقلم",
+    "publishedOn": "نُشر في",
+    "minRead": "دقائق للقراءة",
+    "relatedArticles": "مقالات ذات صلة",
+    "back": "رجوع",
+    "share": "مشاركة",
+    "aboutAuthor": "عن الكاتب"
+  },
+  "Search": {
+    "placeholder": "البحث في المقالات...",
+    "noResults": "لم يتم العثور على نتائج لـ",
+    "resultsFor": "نتائج لـ"
+  },
+  "Footer": {
+    "rights": "جميع الحقوق محفوظة.",
+    "about": "عن الموقع",
+    "contact": "اتصل بنا",
+    "terms": "شروط الخدمة",
+    "tagline": "المنظور العالمي."
+  },
+  "Newsletter": {
+    "title": "اشترك في النشرة الإخبارية",
+    "description": "احصل على أحدث الأخبار والتحديثات مباشرة في بريدك الوارد.",
+    "placeholder": "أدخل عنوان بريدك الإلكتروني",
+    "button": "اشتراك"
+  },
+  "Comments": {
+    "title": "التعليقات",
+    "placeholderName": "اسمك",
+    "placeholderComment": "أضف تعليقًا...",
+    "post": "نشر التعليق",
+    "delete": "حذف",
+    "noComments": "لا توجد تعليقات حتى الآن. كن أول من يشارك أفكاره!"
+  }
+}
